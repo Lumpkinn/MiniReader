@@ -1,6 +1,7 @@
 import supervisor
 import terminalio, board
-import analogio import AnalogIn
+import analogio 
+import AnalogIn
 from adafruit_display_text import label
 
 #TODO: get text from sd card

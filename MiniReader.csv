@@ -1,0 +1,7 @@
+"Reference","Qty","Value","DNP","Exclude from BOM","Exclude from Board","Exclude from Simulation","Exclude from Position Files","Footprint","Datasheet"
+"A1","1","RaspberryPi_Pico","","","","","${EXCLUDE_FROM_POS_FILES}","Module:RaspberryPi_Pico_Common_THT","https://datasheets.raspberrypi.com/pico/pico-datasheet.pdf"
+"C2","1","10 µF","","","","","${EXCLUDE_FROM_POS_FILES}","Capacitor_SMD:C_0805_2012Metric",""
+"C3","1","100 nF","","","","","${EXCLUDE_FROM_POS_FILES}","",""
+"J1","1","Conn_01x09","","","","","${EXCLUDE_FROM_POS_FILES}","Connector_RJ:RJ45_Pulse_JK0654219NL_Horizontal",""
+"J2","1","Conn_01x06","","","","","${EXCLUDE_FROM_POS_FILES}","Package_DFN_QFN:QFN-20-1EP_5x5mm_P0.65mm_EP3.35x3.35mm",""
+"RV1","1","R_Potentiometer","","","","","${EXCLUDE_FROM_POS_FILES}","Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm",""
