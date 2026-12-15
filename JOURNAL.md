@@ -25,19 +25,19 @@
 
 **3h**
 
-Today, I mostly did a bit of research and planning.
+Today, I mostly did a bit of research and planning. 
 
-I started off by figuring out which parts I wanted for the project, which ended up being:
+I started off by figuring out which parts I wanted for the project, which ended up being: 
 
-A 2.5 TLT screen, A potentiometer, some sort of removable storage, and a raspberry pi pico.
+A 2.5 TLT screen, A potentiometer, some sort of removable storage, and a raspberry pi pico. 
 (This list is subject to change.)
 
 I then drew up a basic idea of what I wanted the project to look like, and then I looked into each specific part on its own.
 
 ![image](https://halflife.hackclub-assets.com/sessions/znPqAmwpqKgcRf4K4bX1PsOPu2V8arf1/e178239b46fb50a38ef3c48e16351b51c2c3cd8ad8afc9a336dc81fa170f73a8.png)
 
-After that, I started doing some research on each specific part.
-Here are all of the sites that I looked at:
+After that, I started doing some research on each specific part. 
+Here are all of the sites that I looked at: 
 
 https://www.digikey.com/en/articles/the-complete-guide-to-potentiometers
 
@@ -59,11 +59,11 @@ After that, I decided that I was good for now in terms of research, and decided 
 
 **3h**
 
-Today, I started on the scematics for the TFT screen. First, I consulted the guide, and then, I looked back on the TFT screen I decided on last time.
+Today, I started on the scematics for the TFT screen. First, I consulted the guide, and then, I looked back on the TFT screen I decided on last time. 
 
 (This is the one) -> https://www.adafruit.com/product/4311
 
-After that, I had a bit of difficulty with the connectors, so instead of sticking with the 0x08 connector, I opted for a 0x11 connector. After that,  I set up the schematic for both the TFT screen, and for the microcontroller.
+After that, I had a bit of difficulty with the connectors, so instead of sticking with the 0x08 connector, I opted for a 0x11 connector. After that,  I set up the schematic for both the TFT screen, and for the microcontroller. 
 
 ![Wk4 RaspPieScem](https://halflife.hackclub-assets.com/sessions/znPqAmwpqKgcRf4K4bX1PsOPu2V8arf1/1b66ff61709bb0f29598c3677ef5fd9d4d8a589da850b2067ec0227cd269cc02.png)
 
@@ -79,13 +79,13 @@ Next, I need to figure out how I'm supposed to connect the capacitators to the G
 
 **4h**
 
-After I had finished up with the schematics initially, I tried to route everything.
+After I had finished up with the schematics initially, I tried to route everything. 
 
 ![image](https://halflife.hackclub-assets.com/sessions/znPqAmwpqKgcRf4K4bX1PsOPu2V8arf1/19ec467685fcc7d61e9a331ca6241c6036429a553d36ac38e7a9750d8f747d51.png)
 
 Didn't quite look right to me though, and I also noticed that there were significantly more parts listed on the guide, so I decided to go back to the schematics.
 
-I first wanted to work on the connector.
+I first wanted to work on the connector. 
 I looked over some more resources, and eventually decided that it'd be better off to just stick with a 01x09 connector as opposed to the 01x11. This choice came from the fact that I was initially connecting all of the pins, but moving to the 01x09 allowed me to only add the pins I needed, and the extra pin to connect the SD card reader.
 I also added in the labels for the pins.
 
@@ -122,7 +122,7 @@ Here's my stopping point for today:
 
 Today, i started to work on the potentiometer.
 
-I started off by looking at the guide, and hooking up the potentiomenter.
+I started off by looking at the guide, and hooking up the potentiomenter. 
 (I do need to ask for a bit of feedback to make sure that I did it correctly.)
 
 ![image](https://halflife.hackclub-assets.com/sessions/znPqAmwpqKgcRf4K4bX1PsOPu2V8arf1/bdd67acff7b96b1d1c349ce6864e61ccea89afdb0343deab97ab3a830499d62b.png)
